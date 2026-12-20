@@ -1,0 +1,16 @@
+C:\Users\USER\AgendaTelefonica\bin\Debug\net11.0\AgendaTelefonica.exe
+C:\Users\USER\AgendaTelefonica\bin\Debug\net11.0\AgendaTelefonica.deps.json
+C:\Users\USER\AgendaTelefonica\bin\Debug\net11.0\AgendaTelefonica.runtimeconfig.json
+C:\Users\USER\AgendaTelefonica\bin\Debug\net11.0\AgendaTelefonica.runtimeconfig.dev.json
+C:\Users\USER\AgendaTelefonica\bin\Debug\net11.0\AgendaTelefonica.dll
+C:\Users\USER\AgendaTelefonica\bin\Debug\net11.0\AgendaTelefonica.pdb
+C:\Users\USER\AgendaTelefonica\obj\Debug\net11.0\AgendaTelefonica.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\AgendaTelefonica\obj\Debug\net11.0\AgendaTelefonica.AssemblyInfoInputs.cache
+C:\Users\USER\AgendaTelefonica\obj\Debug\net11.0\AgendaTelefonica.AssemblyInfo.cs
+C:\Users\USER\AgendaTelefonica\obj\Debug\net11.0\AgendaTelefonica.csproj.CoreCompileInputs.cache
+C:\Users\USER\AgendaTelefonica\obj\Debug\net11.0\AgendaTelefonica.dll
+C:\Users\USER\AgendaTelefonica\obj\Debug\net11.0\refint\AgendaTelefonica.dll
+C:\Users\USER\AgendaTelefonica\obj\Debug\net11.0\AgendaTelefonica.pdb
+C:\Users\USER\AgendaTelefonica\obj\Debug\net11.0\AgendaTelefonica.genruntimeconfig.cache
+C:\Users\USER\AgendaTelefonica\obj\Debug\net11.0\ref\AgendaTelefonica.dll
+C:\Users\USER\AgendaTelefonica\obj\Debug\net11.0\AgendaTe.230592C7.Up2Date
